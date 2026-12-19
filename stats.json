@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T05:26:44.003Z",
+  "login": "saimulft",
+  "calendar": {
+    "since": "2019-09-30",
+    "lastYearTotal": 4315,
+    "allTimeTotal": 4511,
+    "activeDaysLastYear": 249,
+    "currentStreak": {
+      "days": 53,
+      "start": "2026-10-28",
+      "end": "2026-12-19"
+    },
+    "longestStreak": {
+      "days": 53,
+      "start": "2026-10-28",
+      "end": "2026-12-19"
+    },
+    "busiestDay": {
+      "date": "2026-11-26",
+      "count": 92
+    },
+    "months": [
+      {
+        "month": "2026-01",
+        "count": 32
+      },
+      {
+        "month": "2026-02",
+        "count": 53
+      },
+      {
+        "month": "2026-03",
+        "count": 306
+      },
+      {
+        "month": "2026-04",
+        "count": 137
+      },
+      {
+        "month": "2026-05",
+        "count": 157
+      },
+      {
+        "month": "2026-06",
+        "count": 99
+      },
+      {
+        "month": "2026-07",
+        "count": 40
+      },
+      {
+        "month": "2026-08",
+        "count": 208
+      },
+      {
+        "month": "2026-09",
+        "count": 381
+      },
+      {
+        "month": "2026-10",
+        "count": 827
+      },
+      {
+        "month": "2026-11",
+        "count": 1245
+      },
+      {
+        "month": "2026-12",
+        "count": 818
+      }
+    ],
+    "weekdays": [
+      {
+        "day": "Mon",
+        "count": 574
+      },
+      {
+        "day": "Tue",
+        "count": 635
+      },
+      {
+        "day": "Wed",
+        "count": 614
+      },
+      {
+        "day": "Thu",
+        "count": 663
+      },
+      {
+        "day": "Fri",
+        "count": 701
+      },
+      {
+        "day": "Sat",
+        "count": 680
+      },
+      {
+        "day": "Sun",
+        "count": 448
+      }
+    ]
+  },
+  "code": {
+    "updatedAt": "2026-09-27T14:19:15.890Z",
+    "reposContributed": 70,
+    "commits": 1442,
+    "languages": [
+      {
+        "name": "TypeScript",
+        "percent": 41
+      },
+      {
+        "name": "JavaScript",
+        "percent": 32.2
+      },
+      {
+        "name": "PHP",
+        "percent": 17.5
+      },
+      {
+        "name": "Blade",
+        "percent": 4.7
+      },
+      {
+        "name": "Twig",
+        "percent": 2.4
+      },
+      {
+        "name": "Python",
+        "percent": 0.7
+      },
+      {
+        "name": "Other",
+        "percent": 1.5
+      }
+    ],
+    "excluded": [
+      "HTML",
+      "CSS",
+      "SCSS",
+      "Sass",
+      "Less"
+    ]
+  }
+}
